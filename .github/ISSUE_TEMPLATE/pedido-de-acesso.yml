@@ -1,0 +1,30 @@
+name: Pedido de acesso
+description: Peça acesso de leitura ao repositório privado do Observatório.
+title: "Pedido de acesso: "
+labels: ["pedido de acesso"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Este pedido fica visível nesta página. Não coloque aqui telefone, e-mail ou outros dados pessoais; para isso, escreva para damascenoluc@gmail.com.
+  - type: input
+    id: usuario
+    attributes:
+      label: Seu usuário do GitHub
+      description: O convite de acesso é enviado para este usuário.
+      placeholder: "ex.: meu-usuario"
+    validations:
+      required: true
+  - type: input
+    id: quem
+    attributes:
+      label: Nome e instituição
+      placeholder: "ex.: Maria Silva, Câmara dos Deputados"
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Para que precisa do acesso
+    validations:
+      required: true
