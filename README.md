@@ -11,7 +11,7 @@ Se preferir, escreva para damascenoluc@gmail.com com o assunto "Acesso ao Observ
 ## O que o Observatório faz
 
 - **Redes sociais.** Coleta, várias vezes por dia, os posts do Instagram da Deputada e de cinco perfis de comparação, e as menções a ela no X. Mede engajamento por formato e por tema e acompanha a conversa em ondas.
-- **Análise de conteúdo.** Classifica os posts por tema e por narrativa, com dicionários de termos e termos emergentes (log-odds com prior de Dirichlet, Monroe, Colaresi e Quinn, 2008). Valida as classificações com amostras aleatórias lidas à mão e separa homônimos.
+- **Análise de conteúdo.** Classifica os posts por tema e por narrativa, com dicionários de termos e termos emergentes (log-odds com prior de Dirichlet, Monroe, Colaresi e Quinn, 2008). Valida as classificações com amostras aleatórias lidas à mão e separa homônimos. Um modelo de linguagem (LLM) também classificou os posts e ajudou no código e na leitura dos resultados. O autor revisou o que o modelo fez.
 - **Violência política.** Faz a triagem de ameaças e ofensas e preserva as evidências com cadeia de custódia (hash, data da coleta e URL), para a assessoria jurídica.
 - **Congresso.** Calcula, voto a voto, o índice de convergência de cada deputado com a Federação PT-PCdoB-PV, a partir da API de Dados Abertos da Câmara. Acompanha também a tramitação das proposições de interesse na Câmara e no Senado.
 - **Imprensa.** Coleta, sem duplicatas, as matérias que citam a Deputada.
